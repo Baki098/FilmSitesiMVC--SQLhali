@@ -1,0 +1,32 @@
+@{
+    ViewData["Title"] = "Create";
+}
+
+<h1>@ViewData["Title"]</h1>
+
+<form asp-action="Create" asp-controller="Movie" method="post">
+    <div class="container">
+        <form>
+            <div class="mb-3 row">
+                <label for="Ad" class="col-4 col-form-label"></label>
+                <div class="col-4">
+                    <input type="text" class="form-control" name="Ad" id="filmAdi" placeholder="Name"/>
+                </div>
+            </div>
+            <div class="mb-3 row">
+                <label for="Ad" class="col-4 col-form-label"></label>
+                <div class="col-4">
+                    <input type="text" class="form-control" name="Yil" id="film yili" placeholder="Yil"/>
+                </div>
+            </div>
+            
+            <div class="mb-3 row">
+                <div class="offset-sm-4 col-sm-8">
+                    <button type="submit" class="btn btn-primary">
+                        Ekle
+                    </button>
+                </div>
+            </div>
+        </form>
+    </div>
+</form>

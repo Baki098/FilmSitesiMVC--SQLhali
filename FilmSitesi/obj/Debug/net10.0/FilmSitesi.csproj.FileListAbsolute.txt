@@ -1,0 +1,194 @@
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\FilmSitesi.GeneratedMSBuildEditorConfig.editorconfig
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\FilmSitesi.AssemblyInfoInputs.cache
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\FilmSitesi.AssemblyInfo.cs
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\FilmSitesi.csproj.CoreCompileInputs.cache
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\FilmSitesi.MvcApplicationPartsAssemblyInfo.cache
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\FilmSitesi.RazorAssemblyInfo.cache
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\FilmSitesi.RazorAssemblyInfo.cs
+C:\2593baki\FilmSitesiMVC\FilmSitesi\bin\Debug\net10.0\appsettings.Development.json
+C:\2593baki\FilmSitesiMVC\FilmSitesi\bin\Debug\net10.0\appsettings.json
+C:\2593baki\FilmSitesiMVC\FilmSitesi\bin\Debug\net10.0\FilmSitesi.staticwebassets.runtime.json
+C:\2593baki\FilmSitesiMVC\FilmSitesi\bin\Debug\net10.0\FilmSitesi.staticwebassets.endpoints.json
+C:\2593baki\FilmSitesiMVC\FilmSitesi\bin\Debug\net10.0\FilmSitesi.exe
+C:\2593baki\FilmSitesiMVC\FilmSitesi\bin\Debug\net10.0\FilmSitesi.deps.json
+C:\2593baki\FilmSitesiMVC\FilmSitesi\bin\Debug\net10.0\FilmSitesi.runtimeconfig.json
+C:\2593baki\FilmSitesiMVC\FilmSitesi\bin\Debug\net10.0\FilmSitesi.dll
+C:\2593baki\FilmSitesiMVC\FilmSitesi\bin\Debug\net10.0\FilmSitesi.pdb
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\scopedcss\bundle\FilmSitesi.styles.css
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\scopedcss\projectbundle\FilmSitesi.bundle.scp.css
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\compressed\p0ntlk1st0-{0}-b9sayid5wm-b9sayid5wm.gz
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\compressed\eopvzzzgzj-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\compressed\qio4qz7hbg-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\compressed\83rn71bmez-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\compressed\4rl9hb8ot2-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\compressed\vzrrl6c5o6-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\compressed\6yd92s8lcr-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\compressed\etvgu0ycif-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\compressed\i65vkq6j90-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\compressed\q8gz1abt5w-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\compressed\hwqmoemv0u-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\compressed\r10temkz41-{0}-ub07r2b239-ub07r2b239.gz
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\compressed\rfxsi5aj2b-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\compressed\tagnpyvlvt-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\compressed\ynumv8b494-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\compressed\dbhhudmumo-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\compressed\2yqgfmqgwt-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\compressed\z9trw7cl06-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\compressed\a6yx7p42rw-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\compressed\sg2d1zjamc-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\compressed\7dj33t6x9q-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\compressed\3a3ufelxfq-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\compressed\affk24av7j-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\compressed\e35u3yxz4i-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\compressed\64lcgsmtx4-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\compressed\i1xtch4t3p-{0}-06098lyss8-06098lyss8.gz
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\compressed\v2p26xgac2-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\compressed\kzasyq6tfp-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\compressed\c03zhr1by5-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\compressed\s3wfpsuf5e-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\compressed\0stpedgs78-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\compressed\glfyrtb74g-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\compressed\yide6iisow-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\compressed\fayjflxfp9-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\compressed\42nwkwhwmj-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\compressed\82tv2aoznp-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\compressed\i2osv27hex-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\compressed\50s712s43b-{0}-493y06b0oq-493y06b0oq.gz
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\compressed\947pd5hczb-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\compressed\irhz6v61r9-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\compressed\jqj6dicgqi-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\compressed\a3jdf585il-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\compressed\t6s7lesoo4-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\compressed\rrb0we047s-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\compressed\bm1ey2346c-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\compressed\pzful9plse-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\compressed\2xs9p3xunp-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\compressed\r6zulkpa2k-{0}-47otxtyo56-47otxtyo56.gz
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\compressed\if03ar49vo-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\compressed\ez5p91knqn-{0}-356vix0kms-356vix0kms.gz
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\compressed\vaiwc0m0sj-{0}-83jwlth58m-83jwlth58m.gz
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\compressed\qs7jgb9t6e-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\compressed\3nes0yvwjl-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\compressed\7en339zu7c-{0}-ag7o75518u-ag7o75518u.gz
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\compressed\c4eh49q6d0-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\compressed\9a2ryxdcvw-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\compressed\ciugvwua6p-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\compressed\vc1hnppy6m-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\compressed\dmesygagea-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\compressed\w3o7u0vvhy-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\compressed\2ypzjpeacj-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\compressed\6d2ew2rp7c-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\compressed\ubwzrg6n1z-{0}-uxvnieg9bk-uxvnieg9bk.gz
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\compressed\e1b3d8kafa-{0}-uxvnieg9bk-uxvnieg9bk.gz
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\staticwebassets.build.json
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\staticwebassets.development.json
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\swae.build.ex.cache
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\FilmSitesi.dll
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\refint\FilmSitesi.dll
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\FilmSitesi.pdb
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\FilmSitesi.genruntimeconfig.cache
+C:\2593baki\FilmSitesiMVC\FilmSitesi\obj\Debug\net10.0\ref\FilmSitesi.dll
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\bin\Debug\net10.0\appsettings.Development.json
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\bin\Debug\net10.0\appsettings.json
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\bin\Debug\net10.0\FilmSitesi.staticwebassets.endpoints.json
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\bin\Debug\net10.0\FilmSitesi.staticwebassets.runtime.json
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\bin\Debug\net10.0\FilmSitesi.exe
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\bin\Debug\net10.0\FilmSitesi.deps.json
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\bin\Debug\net10.0\FilmSitesi.runtimeconfig.json
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\bin\Debug\net10.0\FilmSitesi.dll
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\bin\Debug\net10.0\FilmSitesi.pdb
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\FilmSitesi.GeneratedMSBuildEditorConfig.editorconfig
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\FilmSitesi.AssemblyInfoInputs.cache
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\FilmSitesi.AssemblyInfo.cs
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\FilmSitesi.csproj.CoreCompileInputs.cache
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\FilmSitesi.MvcApplicationPartsAssemblyInfo.cache
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\FilmSitesi.RazorAssemblyInfo.cache
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\FilmSitesi.RazorAssemblyInfo.cs
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\scopedcss\bundle\FilmSitesi.styles.css
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\scopedcss\projectbundle\FilmSitesi.bundle.scp.css
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\compressed\p0ntlk1st0-{0}-b9sayid5wm-b9sayid5wm.gz
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\compressed\eopvzzzgzj-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\compressed\qio4qz7hbg-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\compressed\83rn71bmez-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\compressed\4rl9hb8ot2-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\compressed\vzrrl6c5o6-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\compressed\6yd92s8lcr-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\compressed\etvgu0ycif-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\compressed\i65vkq6j90-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\compressed\q8gz1abt5w-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\compressed\hwqmoemv0u-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\compressed\r10temkz41-{0}-ub07r2b239-ub07r2b239.gz
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\compressed\rfxsi5aj2b-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\compressed\tagnpyvlvt-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\compressed\ynumv8b494-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\compressed\dbhhudmumo-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\compressed\2yqgfmqgwt-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\compressed\z9trw7cl06-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\compressed\a6yx7p42rw-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\compressed\sg2d1zjamc-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\compressed\7dj33t6x9q-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\compressed\3a3ufelxfq-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\compressed\affk24av7j-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\compressed\e35u3yxz4i-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\compressed\64lcgsmtx4-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\compressed\i1xtch4t3p-{0}-06098lyss8-06098lyss8.gz
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\compressed\v2p26xgac2-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\compressed\kzasyq6tfp-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\compressed\c03zhr1by5-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\compressed\s3wfpsuf5e-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\compressed\0stpedgs78-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\compressed\glfyrtb74g-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\compressed\yide6iisow-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\compressed\fayjflxfp9-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\compressed\42nwkwhwmj-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\compressed\82tv2aoznp-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\compressed\i2osv27hex-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\compressed\50s712s43b-{0}-493y06b0oq-493y06b0oq.gz
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\compressed\947pd5hczb-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\compressed\irhz6v61r9-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\compressed\jqj6dicgqi-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\compressed\a3jdf585il-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\compressed\t6s7lesoo4-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\compressed\rrb0we047s-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\compressed\bm1ey2346c-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\compressed\pzful9plse-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\compressed\2xs9p3xunp-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\compressed\r6zulkpa2k-{0}-47otxtyo56-47otxtyo56.gz
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\compressed\if03ar49vo-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\compressed\ez5p91knqn-{0}-356vix0kms-356vix0kms.gz
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\compressed\vaiwc0m0sj-{0}-83jwlth58m-83jwlth58m.gz
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\compressed\qs7jgb9t6e-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\compressed\3nes0yvwjl-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\compressed\7en339zu7c-{0}-ag7o75518u-ag7o75518u.gz
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\compressed\c4eh49q6d0-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\compressed\9a2ryxdcvw-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\compressed\ciugvwua6p-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\compressed\vc1hnppy6m-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\compressed\dmesygagea-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\compressed\w3o7u0vvhy-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\compressed\2ypzjpeacj-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\compressed\6d2ew2rp7c-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\compressed\ubwzrg6n1z-{0}-uxvnieg9bk-uxvnieg9bk.gz
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\compressed\e1b3d8kafa-{0}-uxvnieg9bk-uxvnieg9bk.gz
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\staticwebassets.build.json
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\staticwebassets.development.json
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\swae.build.ex.cache
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\FilmSitesi.dll
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\refint\FilmSitesi.dll
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\FilmSitesi.pdb
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\FilmSitesi.genruntimeconfig.cache
+C:\2593baki\FilmSitesiMVC -SQLhali\FilmSitesi\obj\Debug\net10.0\ref\FilmSitesi.dll

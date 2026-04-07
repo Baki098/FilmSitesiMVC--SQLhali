@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "FilmSitesi/1.0.0": {
+        "runtime": {
+          "FilmSitesi.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "FilmSitesi/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
